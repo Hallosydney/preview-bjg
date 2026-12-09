@@ -2256,7 +2256,7 @@
               </button>
               <button type="button" class="aud-mini" data-route="/pengadaan-smk-korporat">
                 <strong>Pengadaan SMK &amp; Dealer</strong>
-                <span>Katalog PT. Bintan Indo Teknik · Faktur PPN &amp; Quotation</span>
+                <span>Legalitas PT. Bintan Indo Teknik · Faktur PPN &amp; Quotation</span>
               </button>
               <button type="button" class="aud-mini" data-route="/showroom-dan-purna-jual">
                 <strong>Cek Unit di Live Showroom</strong>
@@ -2370,7 +2370,7 @@
             <div>
               <span class="hub-card__tag">JALUR 03 · B2B / B2G / PPN</span>
               <h3>Pengadaan SMK, LPK &amp; Dealer</h3>
-              <p>Berpengalaman memasok SMKN 56 Jakarta, SMKN 1 Cianjur, Hyundai Ciputat, dan Auto2000. Tersedia katalog resmi PT. Bintan Indo Teknik &amp; faktur PPN.</p>
+              <p>Berpengalaman memasok SMKN 56 Jakarta, SMKN 1 Cianjur, Hyundai Ciputat, dan Auto2000. Pengadaan resmi PT. Bintan Indo Teknik lengkap spesifikasi &amp; faktur PPN.</p>
             </div>
             <button type="button" data-route="/pengadaan-smk-korporat" class="btn btn--outline btn--sm btn--block">Info Pengadaan SMK &amp; PT →</button>
           </article>
@@ -2589,8 +2589,8 @@
       <div class="container">
         <div class="doc-grid">
           <div class="doc-card">
-            <strong>Katalog Resmi PT</strong>
-            <span>Tersedia katalog resmi <em>PT. BINTAN INDO TEKNIK</em> lengkap spesifikasi teknis untuk lampiran proposal pengadaan.</span>
+            <strong>Legalitas PT Resmi</strong>
+            <span>Pengadaan resmi atas nama <em>PT. BINTAN INDO TEKNIK</em> lengkap dokumen perusahaan &amp; spesifikasi teknis siap lampir.</span>
           </div>
           <div class="doc-card">
             <strong>Faktur Pajak &amp; PPN</strong>
@@ -2606,7 +2606,7 @@
           </div>
         </div>
 
-        <div class="smk-grid">
+        <div class="smk-grid" style="margin-bottom:0;">
           <article class="panel-white" style="display:flex; flex-direction:column; justify-content:space-between; gap:14px;">
             <div>
               <span class="hub-card__tag">PAKET PENDIDIKAN · STANDAR TKR</span>
@@ -2643,14 +2643,6 @@
             </div>
             <button type="button" class="btn btn--navy btn--block" id="loadDealerPkgBtn">Minta Quotation Paket Dealer / PT →</button>
           </article>
-        </div>
-
-        <div class="panel-white" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; background:var(--gold-50); border-color:rgba(184,131,34,0.4);">
-          <div>
-            <strong class="display" style="font-size:19px;">Butuh File Katalog Resmi PT. BINTAN INDO TEKNIK atau Penawaran Kustom?</strong>
-            <p style="margin:3px 0 0; font-size:13.2px; color:var(--slate-700);">Tim corporate sales kami siap kirimkan katalog PDF lengkap beserta surat penawaran berstempel perusahaan.</p>
-          </div>
-          <a href="https://wa.me/6281386460789?text=Halo%20Tim%20Corporate%20Bintan%20Jaya%20Group%2C%20saya%20ingin%20meminta%20Katalog%20PDF%20resmi%20PT.%20Bintan%20Indo%20Teknik%20untuk%20kebutuhan%20pengadaan." target="_blank" rel="noopener noreferrer" class="btn btn--emerald">Minta Katalog Resmi via WA →</a>
         </div>
       </div>
     </section>
@@ -3903,7 +3895,7 @@
           grid.innerHTML = `
             <div class="panel-white" style="grid-column:1/-1; text-align:center; padding:28px;">
               <strong class="display" style="font-size:19px;">Tidak ada produk yang cocok dengan filter ini</strong>
-              <p style="color:var(--slate-600); margin:6px 0 14px;">Coba reset filter atau hubungi sales kami untuk cek stok 63+ SKU lainnya.</p>
+              <p style="color:var(--slate-600); margin:6px 0 14px;">Coba atur ulang kata kunci, kategori, merek, atau rentang harga untuk melihat seluruh produk tersedia.</p>
               <button type="button" class="btn btn--primary btn--sm" id="resetCatAll">Reset Semua Filter</button>
             </div>
           `;
@@ -3962,7 +3954,7 @@
               <div style="display:grid; gap:8px;">
                 <button type="button" class="btn btn--primary btn--block" id="pdpAddRfq">+ Tambah ke Daftar Penawaran (RFQ)</button>
                 <div style="display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px;">
-                  <a href="https://wa.me/${SALES_WA}?text=${encodeURIComponent(`Halo Bintan Jaya Group, saya tertarik dengan ${p.name} (${p.sku}). Mohon info ketersediaan & penawarannya.`)}" data-track-product="${p.id}" target="_blank" rel="noopener noreferrer" class="btn btn--emerald btn--sm">Tanya Sales WA</a>
+                  <button type="button" data-route="/penawaran" class="btn btn--navy btn--sm">Lihat Penawaran →</button>
                   <button type="button" class="btn btn--outline btn--sm" id="pdpSpecBtn">Lembar Spek</button>
                 </div>
               </div>
